@@ -18,8 +18,8 @@ export const site = {
   // TODO: replace each address with your real profile link.
   socials: [
     { label: 'GitHub', href: 'https://github.com/calebmensahmawuli-stack' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/Caleb Mensah ' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/caleb-mensah-a95b57292' },
     { label: 'Instagram', href: 'https://www.instagram.com/cmmensah_' },
-    { label: 'WhatsApp', href: 'https://wa.me/23353 503 3495' }, // 233 = Ghana, then your number without the leading 0
+    { label: 'WhatsApp', href: 'https://wa.me/233535033495' }, // 233 = Ghana, then your number without the leading 0
   ],
 };
