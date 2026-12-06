@@ -1,0 +1,29 @@
+{
+  "name": "caleb-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/optimize-images.mjs && vite build && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "predev": "node scripts/optimize-images.mjs",
+    "contrast": "node scripts/check-contrast.mjs",
+    "prelaunch": "node scripts/prelaunch-check.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/source-sans-3": "^5.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.1"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

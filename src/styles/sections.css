@@ -1,0 +1,68 @@
+/* Stage 2: About, Projects, Experience, Contact and case-study pages. Uses the design tokens only. */
+.section .section-intro { margin-top: var(--space-3); color: var(--muted); }
+.subhead { font-size: var(--text-lg); margin: var(--space-7) 0 var(--space-4); }
+.section .prose p, .case p { color: var(--text); }
+.section .prose p + p { margin-top: var(--space-4); }
+
+/* About */
+.about-grid { display: grid; gap: var(--space-6); margin-top: var(--space-6); align-items: start; }
+.portrait { width: 100%; max-width: 20rem; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
+  border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); }
+@media (min-width: 48rem) { .about-grid { grid-template-columns: 18rem 1fr; gap: var(--space-8); } }
+
+.skills { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+.skills h4 { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 600; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); margin: 0 0 var(--space-3); }
+.chips, .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.chips li, .tags li { border: 1px solid var(--line); border-radius: 999px; padding: .15rem .75rem;
+  font-size: var(--text-sm); color: var(--text); background: var(--surface); }
+
+/* Projects */
+.project-grid { display: grid; gap: var(--space-5); margin-top: var(--space-6);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.card { position: relative; height: 100%; display: flex; flex-direction: column; overflow: hidden;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.card img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; border-bottom: 1px solid var(--line); }
+.card-body { padding: var(--space-5); display: flex; flex-direction: column; gap: var(--space-3); flex: 1; }
+.card h3 { font-size: 1.35rem; }
+.card-link { color: var(--text); text-decoration: none; }
+.card-link::after { content: ''; position: absolute; inset: 0; }
+.card:hover { border-color: var(--accent); }
+.card:focus-within { border-color: var(--accent); }
+.card-summary { color: var(--muted); }
+.card-links { display: flex; gap: var(--space-5); margin-top: auto; padding-top: var(--space-2); font-weight: 600; }
+.card-links a { position: relative; z-index: 1; }
+@media (prefers-reduced-motion: no-preference) { .card { transition: border-color .15s ease, transform .15s ease; } .card:hover { transform: translateY(-3px); } }
+
+/* Experience */
+.two-col { display: grid; gap: var(--space-2) var(--space-8); }
+@media (min-width: 60rem) { .two-col { grid-template-columns: 1fr 1fr; } }
+.timeline { border-left: 2px solid var(--line); padding-left: var(--space-5); display: grid; gap: var(--space-6); margin: 0; }
+.timeline li { position: relative; }
+.timeline li::before { content: ''; position: absolute; left: calc(-1 * var(--space-5) - 6px); top: .5rem;
+  width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.t-period { font-size: var(--text-sm); color: var(--muted); }
+.t-title { font-weight: 600; font-size: var(--text-lg); color: var(--text); margin-top: var(--space-1); }
+.t-org { color: var(--accent); font-weight: 600; }
+.t-summary { margin-top: var(--space-2); }
+.resume-row { margin-top: var(--space-7); }
+
+/* Contact */
+.contact-email { margin-top: var(--space-4); font-family: var(--font-display); font-size: var(--text-xl); }
+.contact-email a { color: var(--text); text-decoration-color: var(--accent); }
+.contact-email a:hover { color: var(--accent); }
+.section .social-list { margin-top: var(--space-5); }
+
+/* Case-study page */
+.case { padding-block: var(--space-7) var(--space-9); max-width: 50rem; }
+.case section { margin-top: var(--space-7); }
+.case h1 { font-size: var(--text-hero); }
+.case h2 { font-size: var(--text-xl); margin-bottom: var(--space-3); }
+.back { display: inline-block; margin-bottom: var(--space-6); font-weight: 600; }
+.lead { font-size: var(--text-lg); color: var(--muted); margin-top: var(--space-4); }
+.meta { display: flex; flex-wrap: wrap; gap: var(--space-6); margin: var(--space-5) 0 0; }
+.meta dt { font-size: var(--text-sm); color: var(--muted); }
+.meta dd { margin: 0; font-weight: 600; }
+.case .cta-row { margin-top: var(--space-5); }
+.case-image { width: 100%; height: auto; margin-top: var(--space-6); border-radius: var(--radius); border: 1px solid var(--line); }
+.bullets { display: grid; gap: var(--space-3); padding-left: 1.2rem; list-style: disc; }

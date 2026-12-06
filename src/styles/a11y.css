@@ -1,0 +1,17 @@
+/* Stage 3: accessibility and robustness additions. */
+html { scroll-padding-top: var(--header-h); }
+picture { display: contents; }
+
+/* Theme toggle icons switch with CSS, so there is no flicker before JavaScript runs. */
+.icon-btn .i-sun { display: none; }
+[data-theme='dark'] .icon-btn .i-sun { display: block; }
+[data-theme='dark'] .icon-btn .i-moon { display: none; }
+
+/* The card's title link covers the whole card, so the focus ring goes around the whole card. */
+.card-link:focus-visible { outline: none; }
+.card-link:focus-visible::after { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: var(--radius); }
+
+/* Honor Windows High Contrast and similar modes. */
+@media (forced-colors: active) {
+  .card, .chips li, .tags li, .btn, .icon-btn, .menu-btn { border: 1px solid CanvasText; }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+.vercel
+*.log
+.DS_Store
+# Regenerated on every build by scripts/optimize-images.mjs
+public/images/optimized/
