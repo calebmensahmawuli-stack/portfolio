@@ -8,7 +8,7 @@ export default function Contact() {
       <div className="container">
         <h2 id="contact-title">Contact</h2>
         <div className="contact-grid">
-          <div>
+          <div className="contact-info">
             <div className="prose">
               <p>Have a project, a question or an opportunity? Send a message and I'll get back to you.</p>
             </div>

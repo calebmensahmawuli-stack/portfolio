@@ -1,0 +1,49 @@
+/* Mobile robustness. Rule one: nothing may ever be wider than the screen.
+   This file loads LAST (see main.jsx) so it can refine the earlier stylesheets. */
+
+body { overflow-x: clip; }                       /* safety net: never show a sideways scrollbar */
+img, svg, video, canvas { max-width: 100%; height: auto; }
+pre, table { max-width: 100%; overflow-x: auto; }
+
+/* Long words, emails and web addresses wrap instead of pushing the page wider. */
+:where(h1, h2, h3, h4, p, li, dd, dt, figcaption, blockquote) { overflow-wrap: anywhere; }
+
+/* Grid columns may shrink below their content's width. Without this, one unbreakable
+   string (like a long email address) stretched a whole column past the screen edge. */
+.hero-inner > *, .about-grid > *, .two-col > *, .contact-grid > *,
+.project-grid > *, .skills > *, .case > * { min-width: 0; }
+.contact-grid { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 48rem) { .about-grid { grid-template-columns: 18rem minmax(0, 1fr); } }
+@media (min-width: 60rem) {
+  .hero-inner { grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); }
+  .two-col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+}
+
+/* Email address: sized to fit its column on one line, wrapping only as a last resort. */
+.contact-info { container-type: inline-size; min-width: 0; }
+.contact-email { font-size: 1.1rem; }
+@supports (font-size: 1cqi) { .contact-email { font-size: clamp(1rem, 5.4cqi, 2rem); } }
+.contact-email a { overflow-wrap: anywhere; }
+
+/* Phone menu can scroll when the screen is short (landscape). */
+.nav.is-open { max-height: calc(100svh - var(--header-h)); overflow-y: auto; }
+
+/* Comfortable touch targets (44px) on touch screens. */
+@media (pointer: coarse) {
+  .icon-btn, .menu-btn { min-height: 2.75rem; }
+  .icon-btn { width: 2.75rem; }
+  .brand { display: inline-block; padding-block: .6rem; }
+  .social-list { gap: 0 var(--space-5); }
+  .social-list a { display: inline-block; padding-block: .7rem; border-bottom: 0; text-decoration: underline; text-underline-offset: .25em; }
+  .card-links a, .back, .site-footer a, .contact-email a { display: inline-block; padding-block: .7rem; }
+}
+
+/* Small screens: tighter spacing, stacked full-width buttons. */
+@media (max-width: 40rem) {
+  .hero-inner { padding-block: var(--space-7) var(--space-8); gap: var(--space-6); }
+  .section { padding-block: var(--space-7); }
+  .case { padding-block: var(--space-6) var(--space-8); }
+  .card-body { padding: var(--space-4); }
+  .cta-row .btn, .form .btn { flex: 1 1 100%; width: 100%; }
+}

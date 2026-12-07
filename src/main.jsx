@@ -7,6 +7,7 @@ import './styles/tokens.css';
 import './styles/global.css';
 import './styles/a11y.css';
 import App from './App.jsx';
+import './styles/responsive.css';              // keep this AFTER App so it loads last and wins ties
 
 const container = document.getElementById('root');
 const app = (
