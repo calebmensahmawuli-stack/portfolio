@@ -1,7 +1,7 @@
 // Finds placeholder content you haven't replaced yet. Run: npm run prelaunch
 import fs from 'node:fs';
 
-const FILES = ['src/data/content.js', 'src/data/sections.js', 'src/data/contact.js'];
+const FILES = ['src/data/content.js', 'src/data/sections.js', 'src/data/research.js', 'src/data/contact.js'];
 const RULES = [
   [/\bTODO\b/, 'TODO left in'],
   [/your-username/, 'placeholder profile link'],
@@ -12,7 +12,7 @@ const RULES = [
 
 const problems = [];
 for (const file of FILES) {
-  if (!fs.existsSync(file)) { problems.push(`${file}: file not found`); continue; }
+  if (!fs.existsSync(file)) { if (file.endsWith('research.js')) continue; problems.push(`${file}: file not found`); continue; }
   fs.readFileSync(file, 'utf8').split('\n').forEach((raw, i) => {
     if (/^\s*\/\//.test(raw)) return;                 // comment-only lines are instructions, not content
     const line = raw.replace(/\s\/\/.*$/, '');         // ignore trailing comments (URLs have no space before //)

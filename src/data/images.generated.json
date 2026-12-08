@@ -1,4 +1,15 @@
 {
+  "/images/caleb.jpeg": {
+    "base": "/images/optimized/caleb",
+    "widths": [
+      480,
+      800,
+      810
+    ],
+    "width": 810,
+    "height": 1080,
+    "fallback": "/images/optimized/caleb-810.webp"
+  },
   "/images/profile.jpg": {
     "base": "/images/optimized/profile",
     "widths": [

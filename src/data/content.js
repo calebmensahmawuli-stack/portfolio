@@ -11,6 +11,7 @@ export const site = {
   nav: [
     { id: 'about', label: 'About' },
     { id: 'projects', label: 'Projects' },
+    { id: 'research', label: 'Research' },
     { id: 'experience', label: 'Experience' },
     { id: 'contact', label: 'Contact' },
   ],

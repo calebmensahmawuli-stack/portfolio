@@ -29,6 +29,7 @@ You never need to edit components to change text.
 | Name, title, tagline, email, social links | `src/data/content.js` |
 | Bio, skills, projects, experience, education, résumé link | `src/data/sections.js` |
 | Contact form address | `src/data/contact.js` |
+| Research interests, projects, publications | `src/data/research.js` |
 | Colors, fonts, spacing | `src/styles/tokens.css` |
 
 **Add a project:** copy a whole project block in `sections.js`, paste it below, and change its details. Its `slug` becomes the page address (`/projects/your-slug`), so use lowercase letters and hyphens.

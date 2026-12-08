@@ -3,6 +3,7 @@ import { usePageTitle } from '../hooks/usePageTitle.js';
 import HeroArt from '../components/HeroArt.jsx';
 import About from '../components/About.jsx';
 import Projects from '../components/Projects.jsx';
+import Research from '../components/Research.jsx';
 import Experience from '../components/Experience.jsx';
 import Contact from '../components/Contact.jsx';
 import '../styles/sections.css';
@@ -40,6 +41,7 @@ export default function Home() {
 
       <About />
       <Projects />
+      <Research />
       <Experience />
       <Contact />
     </>
