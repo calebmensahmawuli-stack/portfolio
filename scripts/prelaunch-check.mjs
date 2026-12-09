@@ -25,9 +25,9 @@ for (const file of FILES) {
 const contact = fs.existsSync('src/data/contact.js') ? fs.readFileSync('src/data/contact.js', 'utf8') : '';
 if (/FORMSPREE_ID\s*=\s*['"]{2}/.test(contact)) problems.push('src/data/contact.js  Formspree ID is empty, so the contact form cannot send');
 
+// The résumé is optional. Only warn if one is present and is still the tiny placeholder file.
 const resume = 'public/Caleb-Mawuli-Mensah-Resume.pdf';
-if (!fs.existsSync(resume)) problems.push(`${resume}  résumé file is missing`);
-else if (fs.statSync(resume).size < 4000) problems.push(`${resume}  looks like the small placeholder résumé`);
+if (fs.existsSync(resume) && fs.statSync(resume).size < 4000) problems.push(`${resume}  looks like the small placeholder résumé`);
 
 if (problems.length) {
   console.log(`\n${problems.length} thing(s) to fix before launch:\n`);

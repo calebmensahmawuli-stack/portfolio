@@ -6,10 +6,11 @@ export const about = {
   // TODO: replace /public/images/profile.jpg with your photo (e.g. profile.webp), then update src, width and height.
   photo: { src: '/images/profile.jpg', alt: 'Portrait of Caleb Mawuli Mensah', width: 800, height: 1000 },
   paragraphs: [
-    "I'm a mathematical physicist and computer scientist based in Ghana. I like problems where a clear idea and a careful argument make something hard feel simple.",
-    'I build software with the same habits I use in mathematics: define the problem precisely, reason about the edge cases, and test claims instead of assuming them. My recent work is full-stack web development with a focus on security and accessibility.',
+    "Caleb Mawuli Mensah is a Mathematical Physics graduate and a second-year MPhil Computer Science student with a strong interdisciplinary interest in aerospace and propulsion engineering. His academic background in Mathematics, specializing in Mathematical Physics, provides him with a solid foundation in applied mathematics, physical modelling, computational analysis, and the fundamental principles governing physical systems.",  
+    'Currently, his MPhil research focuses on “Digital-Twin-Assisted Propeller Fault Detection for Electric Aircraft Using Motor Signals and Generative Semi-Supervised Learning,” where he explores the integration of physics-based modelling, digital twin technology, artificial intelligence, and machine learning to detect propeller faults and enhance the reliability of electric aircraft propulsion systems.',
+    'Driven by a passion for aerospace technology, Caleb aspires to integrate mathematical physics and computational intelligence into propulsion engineering, particularly in the modelling, simulation, analysis, optimisation, and intelligent monitoring of advanced propulsion systems.',
     // TODO: replace this with what you study or research, what you are looking for, and something personal.
-    'I am currently an Mphil Computer Science in my second year working on "Digital-Twin assisted propeller-fault detection for electric aircraft using motor signals and genearative based model supervised learning.',
+    ' His long-term goal is to contribute to the development of next-generation aerospace propulsion technologies, including electric aircraft propulsion and rocket and space propulsion systems, by bridging the gap between physical engineering principles and intelligent computational solutions.',
   ],
 };
 
@@ -27,7 +28,7 @@ export const projects = [
   {
     slug: 'login-dashboard',
     title: 'Secure login dashboard',
-    summary: 'A full-stack authentication system with role-based access and a products and pricing dashboard.',
+    summary: 'A full-stack authentication system with role-based access of products and pricing dashboard.',
     year: '2026',
     role: 'Developer',
     image: { src: '/images/caleb.jpeg', alt: 'Portrait of Caleb Mawuli Mensah', width: 3000, height: 4000 }, // TODO: add a real screenshot
@@ -76,4 +77,4 @@ export const education = [
 ];
 
 // Put your résumé in /public and keep this filename, or change href to match.
-export const resume = { href: '/Caleb-Mawuli-Mensah-Resume.pdf', label: 'Download résumé (PDF)' };
+export const resume = { href: '', label: 'Download résumé (PDF)' };

@@ -1,3 +1,4 @@
+import { site } from '../data/content.js';
 import { experience, education, resume } from '../data/sections.js';
 
 function Timeline({ items, titleKey, orgKey }) {
@@ -16,6 +17,10 @@ function Timeline({ items, titleKey, orgKey }) {
 }
 
 export default function Experience() {
+  // No file is hosted. The button opens an email to you, already addressed and worded.
+  // To host a file again, set `href` in the `resume` line of sections.js to its address.
+  const requestHref = `mailto:${site.email}?subject=${encodeURIComponent('Résumé request')}&body=${encodeURIComponent('Hello Caleb,\n\nI would like to request a copy of your résumé.\n\nThank you.')}`;
+
   return (
     <section id="experience" className="section" tabIndex={-1} aria-labelledby="experience-title">
       <div className="container">
@@ -31,7 +36,11 @@ export default function Experience() {
           </div>
         </div>
         <p className="resume-row">
-          <a className="btn btn--primary" href={resume.href} download>{resume.label}</a>
+          {resume && resume.href ? (
+            <a className="btn btn--primary" href={resume.href} download>{resume.label}</a>
+          ) : (
+            <a className="btn btn--primary" href={requestHref}>{(resume && resume.requestLabel) || 'Request my résumé'}</a>
+          )}
         </p>
       </div>
     </section>
