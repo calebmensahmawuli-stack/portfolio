@@ -4,7 +4,7 @@
 
 export const about = {
   // TODO: replace /public/images/profile.jpg with your photo (e.g. profile.webp), then update src, width and height.
-  photo: { src: '/images/profile.jpg', alt: 'Portrait of Caleb Mawuli Mensah', width: 800, height: 1000 },
+  photo: { src: '/images/mensah.jpeg', alt: 'Portrait of Caleb Mawuli Mensah', width: 800, height: 1000 },
   paragraphs: [
     "Caleb Mawuli Mensah is a Mathematical Physics graduate and a second-year MPhil Computer Science student with a strong interdisciplinary interest in aerospace and propulsion engineering. His academic background in Mathematics, specializing in Mathematical Physics, provides him with a solid foundation in applied mathematics, physical modelling, computational analysis, and the fundamental principles governing physical systems.",  
     'Currently, his MPhil research focuses on “Digital-Twin-Assisted Propeller Fault Detection for Electric Aircraft Using Motor Signals and Generative Semi-Supervised Learning,” where he explores the integration of physics-based modelling, digital twin technology, artificial intelligence, and machine learning to detect propeller faults and enhance the reliability of electric aircraft propulsion systems.',
