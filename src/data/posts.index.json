@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "slug": "welcome",
+    "title": "Welcome to my journal",
+    "date": "2026-12-10",
+    "topics": [
+      "Life",
+      "Propulsion prep"
+    ],
+    "summary": "What I am writing here: life, experiences, and my preparation to become a propulsion engineer.",
+    "readingMinutes": 1,
+    "excerpt": "This is the first entry in my journal. I am using this space to share three things: Life. What I am learning about living, working and growing. Experiences. The projects, lessons and mistakes along the way. Preparation. How I am getting ready to become a propulsion engineer, one milestone at a time.",
+    "draft": true
+  }
+]
