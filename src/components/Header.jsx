@@ -24,7 +24,8 @@ export default function Header() {
           <ul>
             {site.nav.map((item) => (
               <li key={item.id}>
-                <Link to={{ pathname: '/', hash: `#${item.id}` }} onClick={close}>{item.label}</Link>
+                {/* Items with a "path" are separate pages; the others scroll to a section on the home page. */}
+                <Link to={item.path ? item.path : { pathname: '/', hash: `#${item.id}` }} onClick={close}>{item.label}</Link>
               </li>
             ))}
           </ul>

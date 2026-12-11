@@ -13,6 +13,8 @@ export const site = {
     { id: 'projects', label: 'Projects' },
     { id: 'research', label: 'Research' },
     { id: 'experience', label: 'Experience' },
+    { id: 'journal', label: 'Journal', path: '/journal' },
+    { id: 'roadmap', label: 'Roadmap', path: '/roadmap' },
     { id: 'contact', label: 'Contact' },
   ],
 

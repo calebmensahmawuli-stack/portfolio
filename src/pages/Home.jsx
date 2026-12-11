@@ -5,6 +5,7 @@ import About from '../components/About.jsx';
 import Projects from '../components/Projects.jsx';
 import Research from '../components/Research.jsx';
 import Experience from '../components/Experience.jsx';
+import LatestPosts from '../components/LatestPosts.jsx';
 import Contact from '../components/Contact.jsx';
 import '../styles/sections.css';
 
@@ -43,6 +44,7 @@ export default function Home() {
       <Projects />
       <Research />
       <Experience />
+      <LatestPosts />
       <Contact />
     </>
   );

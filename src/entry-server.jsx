@@ -4,7 +4,9 @@ import App from './App.jsx';
 import { beginHeadCapture, endHeadCapture, headToHtml } from './head.js';
 
 // Called by scripts/prerender.mjs once per page at build time.
-export function render(url) {
+// `data.postBodies` carries the text of journal posts, so each post page is built with its full content.
+export function render(url, data = {}) {
+  globalThis.__POST_BODIES__ = data.postBodies || {};
   beginHeadCapture();
   const html = renderToString(
     <StaticRouter location={url}>

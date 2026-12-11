@@ -29,6 +29,17 @@ pre, table { max-width: 100%; overflow-x: auto; }
 /* Phone menu can scroll when the screen is short (landscape). */
 .nav.is-open { max-height: calc(100svh - var(--header-h)); overflow-y: auto; }
 
+/* Seven menu links need more room than the old breakpoint gave them,
+   so tablets (768 to 1023px wide) use the same drop-down menu as phones. */
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .nav { display: none; position: absolute; top: var(--header-h); left: 0; right: 0; background: var(--bg);
+    border-bottom: 1px solid var(--line); padding: var(--space-3) var(--gutter) var(--space-5); }
+  .nav.is-open { display: block; }
+  .nav ul { flex-direction: column; gap: var(--space-1); }
+  .nav a { padding: var(--space-3) 0; }
+  .menu-btn { display: inline-flex; }
+}
+
 /* Comfortable touch targets (44px) on touch screens. */
 @media (pointer: coarse) {
   .icon-btn, .menu-btn { min-height: 2.75rem; }

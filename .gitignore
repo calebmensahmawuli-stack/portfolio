@@ -7,3 +7,5 @@ dist/
 .DS_Store
 # Regenerated on every build by scripts/optimize-images.mjs
 public/images/optimized/
+# Regenerated on every build by scripts/build-posts.mjs
+public/posts-data/
