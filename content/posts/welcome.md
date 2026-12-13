@@ -2,8 +2,8 @@
 title: Welcome to my journal
 date: 2026-12-10
 topics: [Life, Propulsion prep]
-summary: Why I am writing here: life, experiences, and my preparation to become a propulsion engineer.
-draft: true
+summary: What I am writing here: life, experiences, and my preparation to become a propulsion engineer.
+draft: false
 ---
 
 This is the first entry in my journal. I am using this space to share three things:
@@ -20,4 +20,3 @@ Writing forces me to understand things properly, and it keeps me honest about my
 
 Watch out for my first post!.
 
-(This post is a draft. Edit it, then change `draft: true` to `draft: false` to publish it.)
