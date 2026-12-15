@@ -11,7 +11,7 @@ export const research = {
     'Digital twins',
     'Fault detection and diagnostics',
     'Generative models',
-    'Supervised learning',
+    ' Semi-supervised learning',
   ],
 
   // Current and past research projects.
@@ -23,7 +23,7 @@ export const research = {
       institution: 'Kwame Nkrumah University of Science and Technology',
       status: 'In progress',
       summary: 'Building a digital twin of an electric-aircraft propulsion system and using motor signals with generative-model-based supervised learning to detect propeller faults.',
-      keywords: ['Digital twin', 'Fault detection', 'Generative models', 'Supervised learning'],
+      keywords: ['Digital twin', 'Fault detection', 'Generative models', 'Semi-supervised learning'],
       links: [], // e.g. { label: 'Poster (PDF)', href: 'https://...' }
     },
     {
