@@ -72,9 +72,9 @@ portfolio/
 
 **Themes.** Light and dark follow the system setting, can be toggled manually, and the choice is remembered. `public/theme-init.js` applies it before the page paints, so there is no flash.
 
-**Contact form.** It validates in the browser, includes a hidden spam-trap field, and sends to Formspree. It shows sending, success and error states, and always offers your email address as a fallback.
+**Contact form.** It validates in the browser, includes a hidden spam-trap field, and sends to EmailJS. It shows sending, success and error states, and always offers your email address as a fallback.
 
-**Security headers.** `vercel.json` sets a strict Content-Security-Policy (only your own files, plus Formspree for the form), `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS, `X-Frame-Options` and a cross-origin policy. If you add a third-party script (analytics, fonts from another site), you must also allow it in the policy.
+**Security headers.** `vercel.json` sets a strict Content-Security-Policy (only your own files, plus EmailJS for the form), `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, HSTS, `X-Frame-Options` and a cross-origin policy. If you add a third-party script (analytics, fonts from another site), you must also allow it in the policy.
 
 ## Deploying to Vercel
 

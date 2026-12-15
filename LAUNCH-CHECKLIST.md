@@ -13,8 +13,8 @@ Tick each item before you share the site. Run `npm run prelaunch` first. It find
 - [ ] Spelling checked on every page, including case studies
 
 ## Contact form
-- [ ] Formspree ID is set in `src/data/contact.js`
-- [ ] You confirmed the Formspree email
+- [ ] EmailJS keys (VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, VITE_EMAILJS_PUBLIC_KEY) are set in Vercel
+- [ ] You sent a test message from the live site and it arrived in your inbox
 - [ ] A test message arrives in your inbox
 - [ ] Submitting an empty form shows errors and moves focus to the first field
 - [ ] The error message appears when you're offline
