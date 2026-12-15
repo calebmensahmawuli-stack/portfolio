@@ -10,6 +10,17 @@
     "height": 1080,
     "fallback": "/images/optimized/caleb-810.webp"
   },
+  "/images/mawuli.jpeg": {
+    "base": "/images/optimized/mawuli",
+    "widths": [
+      480,
+      800,
+      1080
+    ],
+    "width": 1080,
+    "height": 482,
+    "fallback": "/images/optimized/mawuli-1080.webp"
+  },
   "/images/mensah.jpeg": {
     "base": "/images/optimized/mensah",
     "widths": [

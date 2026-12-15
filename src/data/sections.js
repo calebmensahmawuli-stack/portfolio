@@ -31,7 +31,7 @@ export const projects = [
     summary: 'A full-stack authentication system with role-based access of products and pricing dashboard.',
     year: '2026',
     role: 'Developer',
-    image: { src: '/images/caleb.jpeg', alt: 'Portrait of Caleb Mawuli Mensah', width: 3000, height: 4000 }, // TODO: add a real screenshot
+    image: { src: '/images/mawuli.jpeg', alt: 'Portrait of Caleb Mawuli Mensah', width: 3000, height: 4000 }, // TODO: add a real screenshot
     tags: ['React', 'Express', 'PostgreSQL', 'Chart.js', 'bcrypt', 'JWT'],
     live: '',
     repo: '', // TODO
@@ -51,7 +51,7 @@ export const projects = [
     summary: 'A fast, accessible personal site with light and dark themes, built to be updated from one content file.',
     year: '2026',
     role: 'Designer and developer',
-    image: { src: '/images/project-placeholder.svg', alt: 'Screenshot of this portfolio website', width: 1200, height: 750 },
+    image: { src: '/images/caleb.jpeg', alt: 'Screenshot of this portfolio website', width: 1200, height: 750 },
     tags: ['React', 'Vite', 'CSS', 'Accessibility'],
     live: '', // TODO: your deployed URL
     repo: '', // TODO
