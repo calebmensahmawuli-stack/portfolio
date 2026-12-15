@@ -108,7 +108,7 @@ if (problems.length) {
   if (!SHOW_DRAFTS) process.exit(1);   // a broken post must stop a real build instead of silently vanishing
 }
 
-posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.title.localeCompare(b.title)));
+posts.sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.title.localeCompare(b.title)));
 fs.mkdirSync(OUT, { recursive: true });
 for (const f of fs.readdirSync(OUT)) if (f.endsWith('.json')) fs.unlinkSync(path.join(OUT, f));
 for (const { html, ...meta } of posts) {

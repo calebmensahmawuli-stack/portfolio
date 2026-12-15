@@ -1,18 +1,5 @@
 [
   {
-    "slug": "my-first-post",
-    "title": "Believe in yourself!",
-    "date": "2026-12-15",
-    "topics": [
-      "Life",
-      "Preparation"
-    ],
-    "summary": "summary: \"My first post, sharing how challenges shaped my journey into web development and encouraging you to keep going.",
-    "readingMinutes": 1,
-    "excerpt": "Believing in yourself is the foundation of every goal you ll ever chase, because when you trust your own abilities, you find the courage to start, the resilience to keep going when it gets hard, and the confidence to turn your dreams into reality. When I started learning web development, I never tho",
-    "draft": true
-  },
-  {
     "slug": "welcome",
     "title": "Welcome to my journal",
     "date": "2026-12-10",
@@ -23,5 +10,17 @@
     "summary": "What I am writing here: life, experiences, and my preparation to become a propulsion engineer.",
     "readingMinutes": 1,
     "excerpt": "This is the first entry in my journal. I am using this space to share three things: Life. What I am learning about living, working and growing. Experiences. The projects, lessons and mistakes along the way. Preparation. How I am getting ready to become a propulsion engineer, one milestone at a time."
+  },
+  {
+    "slug": "my-first-post",
+    "title": "Believe in yourself!",
+    "date": "2026-12-15",
+    "topics": [
+      "Life",
+      "Preparation"
+    ],
+    "summary": "summary: \"My first post, sharing how challenges shaped my journey into web development and encouraging you to keep going.",
+    "readingMinutes": 1,
+    "excerpt": "Believing in yourself is the foundation of every goal you ll ever chase, because when you trust your own abilities, you find the courage to start, the resilience to keep going when it gets hard, and the confidence to turn your dreams into reality. When I started learning web development, I never tho"
   }
 ]
