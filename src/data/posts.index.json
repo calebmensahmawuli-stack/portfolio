@@ -22,5 +22,17 @@
     "summary": "summary: \"My first post, sharing how challenges shaped my journey into web development and encouraging you to keep going.",
     "readingMinutes": 1,
     "excerpt": "Believing in yourself is the foundation of every goal you ll ever chase, because when you trust your own abilities, you find the courage to start, the resilience to keep going when it gets hard, and the confidence to turn your dreams into reality. When I started learning web development, I never tho"
+  },
+  {
+    "slug": "my-second-post",
+    "title": "The power of good friends.",
+    "date": "2026-12-29",
+    "topics": [
+      "Life",
+      "Preparation"
+    ],
+    "summary": "summary: \"Having good friends that hold you accountable for every step you take can help shape your future.",
+    "readingMinutes": 1,
+    "excerpt": "Some people enter your life without a list of things they want from you. They dont offer kindness to collect favours later. If they help you, it s because they can. If they stay, it s because they want to. They don t keep score of what they give and receive. That s the beauty of genuinely good peopl"
   }
 ]
