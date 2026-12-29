@@ -16,7 +16,6 @@ export const about = {
 
 // TODO: edit the groups and items to match what you actually use.
 export const skills = [
-  { group: 'Mathematics', items: ['Cosmology', 'Special Relativity', 'Tensor calculus', 'Theoretical mechanics','Quantum mechanics','Differential Geometry'] },
   { group: 'Programming', items: ['JavaScript', 'Python', 'SQL', 'R', 'Matlab'] },
   { group: 'Web', items: ['React', 'Node.js and Express', 'PostgreSQL', 'Accessibility'] },
   { group: 'Tools', items: ['Git and GitHub', 'Linux', 'Vite'] },
