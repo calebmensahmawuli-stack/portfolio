@@ -5,7 +5,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
-        <p>© {new Date().getFullYear()} {site.name}. Built with React and Vite.</p>
+        <p>© {new Date().getFullYear()} {site.name}. </p>
         <Link to={{ pathname: '/', hash: '#top' }}>Back to top</Link>
       </div>
     </footer>
