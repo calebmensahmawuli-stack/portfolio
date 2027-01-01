@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom';
 import { formatDate } from '../lib/posts.js';
+import PostCover from './PostCover.jsx';
 
 export default function PostCard({ post, level = 2 }) {
   const Heading = `h${level}`;
   return (
     <article className="post-card">
+      <PostCover slug={post.slug} />
       <p className="post-meta">
         <time dateTime={post.date}>{formatDate(post.date)}</time>
         <span aria-hidden="true"> · </span>

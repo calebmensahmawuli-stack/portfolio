@@ -2,7 +2,7 @@
 title: "Believe in yourself!"
 date: 2026-12-15
 topics: [Life, Preparation]
-summary: "summary: "My first post, sharing how challenges shaped my journey into web development and encouraging you to keep going."
+summary: "My first post, sharing how challenges shaped my journey into web development and encouraging you to keep going."
 draft: False
 ---
 

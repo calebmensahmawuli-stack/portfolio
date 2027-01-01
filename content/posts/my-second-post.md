@@ -2,7 +2,7 @@
 title: "The power of good friends."
 date: 2026-12-29
 topics: [Life, Preparation]
-summary: "summary: "Having good friends that hold you accountable for every step you take can help shape your future."
+summary: "Having good friends that hold you accountable for every step you take can help shape your future."
 draft: False
 ---
 
