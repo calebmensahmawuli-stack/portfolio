@@ -66,9 +66,12 @@ export const projects = [
   },
 ];
 
-// TODO: replace the bracketed placeholders with your real history, newest first.
+// Newest first. Optional extras per entry:
+//   tags: ['Topic', ...]            small pills under the entry
+//   highlights: ['Short win', ...]  a bullet list of achievements
+// Copy the object, change the words, and it appears on the timeline.
 export const experience = [
-  { role: 'Teaching Assistant', org: 'Kwame Nkrumah University of Science and Technology', period: 'October 2024 – November 2025', summary: 'As a Teaching Assistant in the Department of Mathematics under the supervision of Dr. Ishmael Takyi, I supported students in exploring key concepts in Cosmology (the expansion of the universe, general relativity, and cosmic evolution), Theoretical Mechanics (Newtonian and Lagrangian mechanics, equations of motion, and conservation laws), Differential Geometry (curves, surfaces, manifolds, curvature, and tensor analysis), and Quantum Mechanics (wave functions, Schrödinger equations, operators, and quantum states). I facilitated tutorials, mathematical derivations, and problem-solving sessions to strengthen students’ theoretical understanding and application of advanced mathematical and physical principles' },
+  { role: 'Teaching Assistant', org: 'Kwame Nkrumah University of Science and Technology', period: 'October 2024 – November 2025', tags: ['Cosmology', 'Theoretical Mechanics', 'Differential Geometry', 'Quantum Mechanics'], summary: 'As a Teaching Assistant in the Department of Mathematics under the supervision of Dr. Ishmael Takyi, I supported students in exploring key concepts in Cosmology (the expansion of the universe, general relativity, and cosmic evolution), Theoretical Mechanics (Newtonian and Lagrangian mechanics, equations of motion, and conservation laws), Differential Geometry (curves, surfaces, manifolds, curvature, and tensor analysis), and Quantum Mechanics (wave functions, Schrödinger equations, operators, and quantum states). I facilitated tutorials, mathematical derivations, and problem-solving sessions to strengthen students’ theoretical understanding and application of advanced mathematical and physical principles' },
 ];
 
 export const education = [

@@ -10,6 +10,12 @@ function Timeline({ items, titleKey, orgKey }) {
           <p className="t-title">{it[titleKey]}</p>
           <p className="t-org">{it[orgKey]}</p>
           <p className="t-summary">{it.summary}</p>
+          {it.highlights && it.highlights.length > 0 && (
+            <ul className="t-highlights">{it.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
+          )}
+          {it.tags && it.tags.length > 0 && (
+            <ul className="tags t-tags" aria-label="Topics">{it.tags.map((t) => <li key={t}>{t}</li>)}</ul>
+          )}
         </li>
       ))}
     </ol>

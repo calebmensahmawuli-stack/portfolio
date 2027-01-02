@@ -1,6 +1,7 @@
 import { site } from '../data/content.js';
 import { usePageTitle } from '../hooks/usePageTitle.js';
 import HeroArt from '../components/HeroArt.jsx';
+import TypedRoles from '../components/TypedRoles.jsx';
 import About from '../components/About.jsx';
 import Projects from '../components/Projects.jsx';
 import Research from '../components/Research.jsx';
@@ -19,6 +20,7 @@ export default function Home() {
             <p className="kicker">{site.location}</p>
             <h1 id="hero-title">{site.name}</h1>
             <p className="hero-title">{site.title}</p>
+            {site.roles && <TypedRoles roles={site.roles} />}
             <p className="tagline">{site.tagline}</p>
 
             <div className="cta-row">

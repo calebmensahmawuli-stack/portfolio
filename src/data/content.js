@@ -4,6 +4,13 @@ export const site = {
   shortName: 'Caleb Mensah',
   title: 'A Mathematical Physicist & Computer Scientist',
   location: 'Kumasi, Ghana',
+  // Cycles in the hero as "I am a ...". Add, remove or reword freely.
+  roles: [
+    'Mathematical Physics graduate',
+    'MPhil Computer Science researcher',
+    'future propulsion engineer',
+    'builder of digital twins for electric aircraft',
+  ],
   // TODO: write your own one-line value statement.
   tagline: 'I turn rigorous mathematics into reliable, well-crafted software.',
   email: 'calebmensahmawuli@gmail.com', // TODO: your public email address

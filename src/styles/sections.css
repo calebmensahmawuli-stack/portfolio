@@ -66,3 +66,53 @@
 .case .cta-row { margin-top: var(--space-5); }
 .case-image { width: 100%; height: auto; margin-top: var(--space-6); border-radius: var(--radius); border: 1px solid var(--line); }
 .bullets { display: grid; gap: var(--space-3); padding-left: 1.2rem; list-style: disc; }
+
+/* ---------- Stage 4: liveliness ---------- */
+.t-highlights { margin-top: var(--space-3); padding-left: 1.2rem; list-style: disc; display: grid; gap: var(--space-2); }
+.t-tags { margin-top: var(--space-3); }
+.chips li, .tags li { cursor: default; }
+
+/* Typed role line under the hero title */
+.typed-line { margin-top: var(--space-4); min-height: 1.7em; font-size: var(--text-lg); color: var(--text); }
+.typed { color: var(--accent); font-weight: 600; }
+.caret { display: inline-block; width: 2px; height: 1.1em; margin-left: 3px; vertical-align: text-bottom; background: var(--accent); }
+
+/* Scroll progress bar */
+.scroll-progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 110; pointer-events: none; }
+.scroll-progress span { display: block; height: 100%; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Soft glow drifting behind the hero */
+  .hero::before { content: ''; position: absolute; top: -18%; right: -12%; width: min(60vw, 42rem); aspect-ratio: 1;
+    border-radius: 50%; pointer-events: none;
+    background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 22%, transparent), transparent);
+    animation: drift 14s ease-in-out infinite alternate; }
+  @keyframes drift { to { transform: translate(-8%, 10%) scale(1.1); } }
+
+  /* Hero text rises in one line at a time (pure CSS, so it works on the prerendered page too) */
+  .hero-inner > div > * { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .hero-inner > div > :nth-child(2) { animation-delay: .08s; }
+  .hero-inner > div > :nth-child(3) { animation-delay: .16s; }
+  .hero-inner > div > :nth-child(4) { animation-delay: .24s; }
+  .hero-inner > div > :nth-child(5) { animation-delay: .32s; }
+  .hero-inner > div > :nth-child(6) { animation-delay: .4s; }
+  .hero-inner > div > :nth-child(7) { animation-delay: .48s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(22px); } }
+
+  .caret { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* Scroll reveal (classes are added by useReveal only to below-the-fold items) */
+  .reveal { opacity: 0; transform: translateY(28px);
+    transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--reveal-delay, 0ms); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  /* Timeline: the newest entry pulses, every dot grows on hover */
+  .timeline li::before { transition: transform .2s ease; }
+  .timeline li:hover::before { transform: scale(1.5); }
+  .timeline li:first-child::before { animation: ping 2.4s ease-out infinite; }
+  @keyframes ping { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); } 80%, 100% { box-shadow: 0 0 0 12px transparent; } }
+
+  .chips li, .tags li { transition: transform .15s ease, border-color .15s ease; }
+  .chips li:hover, .tags li:hover { transform: translateY(-2px); border-color: var(--accent); }
+}
